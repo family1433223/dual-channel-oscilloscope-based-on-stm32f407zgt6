@@ -1,0 +1,23 @@
+Project License and Disclaimer
+
+Copyright (c) 2026 Mengyang Jia
+
+This repository is provided for learning, academic study, and personal research only.
+
+Permission is granted to view, copy, and modify the original project files in this repository
+for non-commercial educational and research purposes only.
+
+Commercial use is not permitted. Without prior written permission from the copyright holder,
+you may not sell, sublicense, redistribute for profit, or use this project or substantial
+parts of it in commercial products or services.
+
+This project is provided "as is", without warranty of any kind, express or implied, including
+but not limited to the warranties of merchantability, fitness for a particular purpose, and
+noninfringement. In no event shall the authors or copyright holders be liable for any claim,
+damages, or other liability, whether in an action of contract, tort, or otherwise, arising
+from, out of, or in connection with the project or the use or other dealings in the project.
+
+Third-party components included in this repository, including STM32 HAL, CMSIS, and any other
+vendor or upstream source files, remain subject to their own original licenses and notices.
+This file applies only to the original project content to the extent permitted by law and does
+not replace or override any third-party license terms.

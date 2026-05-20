@@ -1,0 +1,21 @@
+# Keil uVision user/session files
+*.uvoptx
+*.uvguix.*
+
+# Keil build outputs
+Project/**/MDK-ARM/Objects/
+Project/**/MDK-ARM/Listings/
+*.axf
+*.o
+*.d
+*.dep
+*.htm
+*.map
+*.lst
+*.lnp
+*.sct
+
+# Common OS/editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
